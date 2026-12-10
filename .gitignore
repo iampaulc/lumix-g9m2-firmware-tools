@@ -1,0 +1,5 @@
+ghidra_work/
+*.tmp*
+*.log
+*.zip
+G9m2_V27.bin
